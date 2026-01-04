@@ -135,6 +135,7 @@ h3 {
   }
 }
 
+
 .btn-purple {
   @extend %button;
   background-color: $purple-600;
@@ -142,6 +143,11 @@ h3 {
   b {
     color: $purple-300;
   }
+}
+
+.btn-blue:hover, .btn-purple:hover {
+  opacity: .8;
+  cursor: pointer;
 }
 
 .main-content {
