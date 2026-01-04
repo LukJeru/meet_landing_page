@@ -126,6 +126,13 @@ h3 {
   width: fit-content;
 }
 
+.buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
 .btn-blue {
   @extend %button;
   background-color: $cyan-600;
@@ -158,9 +165,11 @@ h3 {
   text-align: center;
   margin: 2rem 2rem;
 
-  p{
-    @extend %text-preset-4;
-    color: $slate-600;
+  .main-text {
+    p{
+      @extend %text-preset-4;
+      color: $slate-600;
+    }
   }
 }
 
@@ -258,4 +267,114 @@ footer {
   img {
     border-radius: 8px;
   }
+}
+
+
+//media queries
+
+@media only screen and (min-width: 600px) {
+  .hero-content {
+    width: 60%;
+    margin: 2rem auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .buttons {
+    flex-direction: row;
+  }
+
+  .main-content {
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  .gallery {
+    display: flex;
+    width: 100%;
+
+    img {
+      width: 25%;
+    }
+  }
+
+  %button {
+    padding: 1rem 2rem;
+  }
+
+  footer {
+    width: 100%;
+  }
+
+  .footer-hero {
+    width: 50%;
+  }
+}
+
+@media only screen and (min-width: 992px) {
+
+  nav img {
+    margin-bottom: 4rem;
+  }
+  .hero-images {
+    justify-content: space-between;
+    gap: 40rem;
+    justify-content: center;
+
+    img {
+      width: 33%;
+    }
+  }
+
+  .hero-content {
+    width: 33%;
+    position: relative;
+    bottom: 18rem;
+    padding: 0;
+  }
+
+  .main-content {
+    position: relative;
+    bottom: 14rem;
+  }
+
+  .gallery {
+    margin-bottom: 2rem;
+  }
+
+  .main-text {
+    width: 50%;
+  }
+
+  footer {
+    position: absolute;
+    top: 96rem;
+  }
+
+  .footer-hero {
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    height: 20rem;
+
+    h3, p {
+      text-align: left;
+    }
+
+    .btn-purple {
+      display: flex;
+      justify-content: space-between;
+      gap: .3rem;
+    }
+  }
+
+  .number.num2 {
+    position: absolute;
+    top: 94rem;
+  }
+
+  .stripe.num2{
+    position: absolute;
+    top: 88rem;
+  }
+
 }
