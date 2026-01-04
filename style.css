@@ -35,7 +35,7 @@ h3 {
   letter-spacing: 0.25rem;
 }
 
-.footer-hero p, .main-content p, .hero-content p {
+.footer-hero p, .main-content .main-text p, .hero-content p {
   font-size: clamp(1rem, 2vw, 1.125rem);
   line-height: 110%;
 }
@@ -100,6 +100,13 @@ h3 {
   width: fit-content;
 }
 
+.buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
 .btn-blue {
   background-color: #4D96A9;
 }
@@ -127,7 +134,7 @@ h3 {
   text-align: center;
   margin: 2rem 2rem;
 }
-.main-content p {
+.main-content .main-text p {
   color: #87879D;
 }
 
@@ -217,4 +224,91 @@ footer {
 }
 .gallery img {
   border-radius: 8px;
+}
+
+@media only screen and (min-width: 600px) {
+  .hero-content {
+    width: 60%;
+    margin: 2rem auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .buttons {
+    flex-direction: row;
+  }
+  .main-content {
+    width: 80%;
+    margin: 0 auto;
+  }
+  .gallery {
+    display: flex;
+    width: 100%;
+  }
+  .gallery img {
+    width: 25%;
+  }
+  .btn-blue, .btn-purple {
+    padding: 1rem 2rem;
+  }
+  footer {
+    width: 100%;
+  }
+  .footer-hero {
+    width: 50%;
+  }
+}
+@media only screen and (min-width: 992px) {
+  nav img {
+    margin-bottom: 4rem;
+  }
+  .hero-images {
+    justify-content: space-between;
+    gap: 40rem;
+    justify-content: center;
+  }
+  .hero-images img {
+    width: 33%;
+  }
+  .hero-content {
+    width: 33%;
+    position: relative;
+    bottom: 18rem;
+    padding: 0;
+  }
+  .main-content {
+    position: relative;
+    bottom: 14rem;
+  }
+  .gallery {
+    margin-bottom: 2rem;
+  }
+  .main-text {
+    width: 50%;
+  }
+  footer {
+    position: absolute;
+    top: 96rem;
+  }
+  .footer-hero {
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    height: 20rem;
+  }
+  .footer-hero h3, .footer-hero p {
+    text-align: left;
+  }
+  .footer-hero .btn-purple {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.3rem;
+  }
+  .number.num2 {
+    position: absolute;
+    top: 94rem;
+  }
+  .stripe.num2 {
+    position: absolute;
+    top: 88rem;
+  }
 }/*# sourceMappingURL=style.css.map */
